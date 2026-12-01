@@ -1984,6 +1984,7 @@ aldersgruppe
 aldersheim
 aldersklasse
 alderspensjon
+alderspensjonist
 aldersprov
 alderssamansetjing
 alderssamansetnad
@@ -2155,7 +2156,9 @@ allegretto
 allegro
 allegrosats
 allehande
+allehelgensaftan
 allehelgensdag
+allehelgenseftan
 allel
 alleleis
 allemann
@@ -2775,6 +2778,7 @@ andelsdrift
 andelseigar
 andelshavar
 andelsinnskot
+andelsinnskott
 andelslag
 andelsvis
 andenaud
@@ -8140,7 +8144,6 @@ bipolar
 bipolar liding
 biprodukt
 birdie
-birdieput
 birdieputt
 birgittinar
 birgittinarkloster
@@ -10567,6 +10570,7 @@ brubyggar
 brubygging
 brubyggjar
 brud
+brudebilde
 brudebilete
 brudebukett
 brudedans
@@ -10700,6 +10704,8 @@ brunnhovud
 brunnhus
 brunnlok
 brunnlokk
+brunnpissar
+brunnpissing
 brunnvatn
 brunost
 brunrot
@@ -10725,9 +10731,11 @@ brunvare
 brunøygd
 brupilar
 brur
+brurbilde
 brurbilete
 brurbukett
 brurdans
+brurebilde
 brurebilete
 brurebukett
 bruredans
@@ -13345,6 +13353,7 @@ dekonstruere
 dekonstruksjon
 dekontaminere
 dekontaminering
+dekopasj
 dekor
 dekorasjon
 dekorativ
@@ -16036,6 +16045,7 @@ dådrik
 dådskraft
 dådyr
 dådyrkolle
+dåe
 dåfurdast
 dåfurdeleg
 dågjeldande
@@ -16535,6 +16545,7 @@ eh
 ei
 ei [varm|heit] potet
 ei anna skål
+ei brei vifte av noko
 ei dygd av nødvendigheit
 ei fjør i hatten
 ei fjør som blir til fem høns
@@ -21971,6 +21982,7 @@ flattallerk
 flattallerken
 flatterande
 flattere
+flattjarn
 flattjern
 flattrykk
 flattrykt
@@ -37812,6 +37824,7 @@ hormonspiral
 hormonsystem
 hormonterapi
 hormontilskot
+hormontilskott
 horn
 hornaktig
 hornblad
@@ -40830,7 +40843,6 @@ ikkje vere vekke
 ikkje vilje høyre på det øyret
 ikkje vilje sjå for sine auge
 ikkje vilje ta i med ei eldtong
-ikkje ville høyre på det øyret
 ikkje vite av
 ikkje vite av seg
 ikkje vite kva fot ein skal stå på
@@ -40838,7 +40850,7 @@ ikkje vite om ein skal le eller gråte
 ikkje vite si arme råd
 ikkje å forakte
 ikkje å få
-ikkje å undrast på
+ikkje å undrast [på/over]
 ikkje øyrens lyd å få
 ikkje-
 ikkje-arveleg
@@ -53111,9 +53123,9 @@ kvadrivium
 kvadrofoni
 kvadrofonisk
 kvadron
-kvadrupel
 kvadrupel-
 kvadrupelallianse
+kvadruppel
 kvae
 kvaelukt
 kvakk
@@ -57306,6 +57318,7 @@ ljosskygg
 ljosslynge
 ljosslyngje
 ljossterk
+ljosstoff
 ljosstoffrøyr
 ljosstraum
 ljosstrime
@@ -58349,6 +58362,7 @@ lykkestjerne
 lykketal
 lykketreff
 lykkje
+lykkjefotball
 lykkjeknut
 lykkjeknute
 lykkjeskrift
@@ -71230,7 +71244,6 @@ pente
 penthouse
 penthouseleilegheit
 peon
-pep
 pepar
 peparbørse
 peparbøsse
@@ -72211,7 +72224,6 @@ plommetre
 plopp
 ploppe
 plosiv
-plot
 plott
 plottar
 plotte
@@ -74590,7 +74602,6 @@ pustevanske
 pusteøving
 pusting
 puszta
-put
 pute
 putetrekk
 putevar
@@ -86446,6 +86457,7 @@ skrelleslag
 skremme
 skremme opp
 skremme vatnet av nokon
+skremme vitet av nokon
 skremmebilde
 skremmebilete
 skremmebrev
@@ -87565,6 +87577,7 @@ skåp
 skåpdrankar
 skåpdrikkar
 skåpdør
+skåphomse
 skåphylle
 skåpkast
 skåpmus
@@ -93431,6 +93444,7 @@ stongjarn
 stongjern
 stongselleri
 stongskot
+stongskott
 stople
 stoplesjø
 stopp
@@ -96085,7 +96099,6 @@ svigers
 svigerson
 svigersyster
 svigersøster
-sviing
 svijarn
 svijern
 svik
@@ -114077,6 +114090,7 @@ vidareformidling
 vidareføre
 vidareføring
 vidaregåande
+vidaregåande opplæring
 vidaregåande skule
 vidarekomen
 vidarekommen
@@ -114232,6 +114246,7 @@ vike
 vike prioritet
 vikejarn
 vikejern
+vikeline
 vikelinje
 vikemanøver
 vikeplass
@@ -116319,6 +116334,7 @@ xenofob
 xenofobi
 xenogami
 xenon
+xenonljos
 xenonlys
 xenotransplantasjon
 xero-

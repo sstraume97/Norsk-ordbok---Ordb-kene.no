@@ -5590,6 +5590,7 @@ bakgrunn
 bakgrunnsfigur
 bakgrunnsinformasjon
 bakgrunnskunnskap
+bakgrunnsmaterial
 bakgrunnsmateriale
 bakgrunnsmusikk
 bakgrunnssjekk
@@ -7682,6 +7683,7 @@ beviselig
 bevisførsel
 beviskraft
 bevislig
+bevismaterial
 bevismateriale
 bevisst
 bevisstgjøre
@@ -8152,6 +8154,7 @@ biologisk mor
 biologisk produksjon
 biologiske foreldre
 biomasse
+biomaterial
 biomateriale
 biomedisin
 biomedisinsk
@@ -8176,7 +8179,6 @@ bipolar
 bipolar lidelse
 biprodukt
 birdie
-birdieput
 birdieputt
 birgittiner
 birgittinerkloster
@@ -10395,6 +10397,7 @@ brorsønn
 brosje
 brosjere
 brosjyre
+brosjyrematerial
 brosjyremateriale
 brosjyremateriell
 brosme
@@ -11404,6 +11407,7 @@ byggekostnad
 byggekunst
 byggeleder
 byggelån
+byggematerial
 byggemateriale
 byggemelding
 byggemetode
@@ -11453,6 +11457,7 @@ bygningsingeniør
 bygningsinspektør
 bygningskontroll
 bygningslov
+bygningsmaterial
 bygningsmateriale
 bygningspapp
 bygningsplan
@@ -13040,6 +13045,7 @@ dekonstruere
 dekonstruksjon
 dekontaminere
 dekontaminering
+dekopasj
 dekor
 dekorasjon
 dekorativ
@@ -13538,6 +13544,7 @@ det må gudene vite
 det onde øyet
 det opplyste eneveldet
 det osmanske riket
+det parasympatiske nervesystemet
 det perifere nervesystemet
 det periodiske system
 det ptolemeiske systemet
@@ -14744,8 +14751,6 @@ drikkevann
 drikkevannskilde
 drikkevannskjelde
 drikkevare
-drikkevasskilde
-drikkevasskjelde
 drikkevatn
 drikkevise
 drikkfeldig
@@ -15508,6 +15513,7 @@ dådrik
 dådskraft
 dådyr
 dådyrkolle
+dåe
 dåhjort
 dåm
 dåne
@@ -16717,6 +16723,7 @@ elevert
 elevheim
 elevhjem
 elevlag
+elevmaterial
 elevmateriale
 elevmedvirkning
 elevorganisasjon
@@ -17006,6 +17013,7 @@ en annen skål
 en av dagene
 en billig penge
 en bloc
+en bred vifte av noe
 en del
 en del av kaka
 en drakt pryl
@@ -18043,6 +18051,7 @@ ettergiving
 ettergjort
 ettergjøre
 ettergå
+etterhand
 etterhengt
 etterheve
 etterheving
@@ -20779,7 +20788,10 @@ fjøl
 fjølgolv
 fjølgulv
 fjør
+fjørball
 fjørdrakt
+fjørdusk
+fjørdyne
 fjøre
 fjøreknapp
 fjørekoll
@@ -20796,12 +20808,20 @@ fjørfe
 fjørfehold
 fjørfekjøtt
 fjørham
+fjørharv
 fjøring
+fjørkledd
 fjørkre
+fjørlappet
+fjørlappete
 fjørlaus
 fjørlett
 fjørløs
 fjørmadrass
+fjørnerva
+fjørnervet
+fjørpenn
+fjørskifte
 fjørsky
 fjørtopp
 fjørvekt
@@ -22845,6 +22865,7 @@ formodning
 formolde
 formolding
 formonn
+formor
 formsak
 formsans
 formskrift
@@ -23753,6 +23774,7 @@ forverring
 forvert
 forvikling
 forviklingskomedie
+forvilla
 forville
 forville seg
 forvillelse
@@ -27191,6 +27213,7 @@ genitivsomskrivning
 genius
 genmanipulering
 genmanipulert
+genmaterial
 genmateriale
 genmodifisere
 genmodifisering
@@ -27744,6 +27767,7 @@ gjennombløt
 gjennombore
 gjennomborende
 gjennombrott
+gjennombrottskraft
 gjennombrudd
 gjennombruddskraft
 gjennomdrøfte
@@ -27777,6 +27801,7 @@ gjennomgående
 gjennomgåing
 gjennomhulle
 gjennomhulling
+gjennomhøle
 gjennomillustrere
 gjennomillustrert
 gjennomkjøring
@@ -28894,6 +28919,7 @@ goro
 gorojern
 gorr
 gorrblaut
+gorrbløt
 gorrende
 gorret
 gorrete
@@ -29749,6 +29775,7 @@ grunnkrets
 grunnkurs
 grunnlag
 grunnlagsinvestering
+grunnlagsmaterial
 grunnlagsmateriale
 grunnlaus
 grunnlegge
@@ -30987,6 +31014,7 @@ gønne
 gønne på
 gørr
 gørrblaut
+gørrbløt
 gørrende
 gørret
 gørrete
@@ -31555,6 +31583,7 @@ halvautomatisk maskin
 halvbend
 halvbind
 halvbjørn
+halvblanda
 halvblandet
 halvblank
 halvblind
@@ -31903,7 +31932,6 @@ handfast
 handfeste
 handfestning
 handflate
-handflika
 handfliket
 handflikete
 handform
@@ -31939,6 +31967,7 @@ handikaptoalett
 handjern
 handkjerre
 handkjøp
+handklapp
 handkle
 handkoffert
 handkraft
@@ -31948,7 +31977,6 @@ handlaga
 handlagd
 handlaget
 handlanger
-handlappa
 handlappet
 handlappete
 handle
@@ -35896,7 +35924,7 @@ hvi
 hvil
 hvile
 hvile middag
-hvile på sine laurbær
+hvile på [laurbærene|sine laurbær]
 hvile på årene
 hvile seg
 hvile ut
@@ -36314,7 +36342,6 @@ håndfast pant
 håndfeste
 håndfestning
 håndflate
-håndflika
 håndfliket
 håndflikete
 håndform
@@ -36352,7 +36379,6 @@ håndlaga
 håndlagd
 håndlaget
 håndlanger
-håndlappa
 håndlappet
 håndlappete
 håndledd
@@ -36698,6 +36724,7 @@ høgrehånd
 høgreist
 høgrekjøring
 høgrekvinne
+høgrelieff
 høgremann
 høgreorientert
 høgreparti
@@ -36722,6 +36749,7 @@ høgsang
 høgsensitiv
 høgsesong
 høgsete
+høgsinn
 høgskafta
 høgskaftet
 høgskole
@@ -36777,7 +36805,6 @@ høgtsvevende
 høgtysk
 høgvann
 høgvannslinje
-høgvasslinje
 høgvatn
 høgvelbåren
 høgvelbårenhet
@@ -36887,6 +36914,7 @@ hørselsskadet
 hørselssvekka
 hørselssvekkelse
 hørselssvekket
+hørselssvekt
 hørselsvern
 hørselvern
 høst
@@ -37161,6 +37189,7 @@ høysensitiv
 høysesong
 høysete
 høysinn
+høyskafta
 høyskaftet
 høyskole
 høyskolelektor
@@ -37231,7 +37260,6 @@ høytysk
 høytørke
 høyvann
 høyvannslinje
-høyvasslinje
 høyvatn
 høyvelbåren
 høyvelbårenhet
@@ -37287,6 +37315,7 @@ i bytte
 i både pose og sekk
 i bøtter og spann
 i dag
+i dag tidlig
 i dagevis
 i den dur
 i den forstand
@@ -38924,6 +38953,7 @@ innbruddstyveri
 innbryter
 innbu
 innbudt
+innbunden
 innbundet
 innby
 innbydd
@@ -40231,6 +40261,7 @@ isolasjonisme
 isolasjonist
 isolasjonistisk
 isolasjonslag
+isolasjonsmaterial
 isolasjonsmateriale
 isolasjonsmatte
 isolasjonsmotstand
@@ -41643,7 +41674,6 @@ kaldsvette
 kaldtvann
 kaldtvannskran
 kaldtvannsomslag
-kaldtvasskran
 kaldtvassomslag
 kaldtvatn
 kaldvatn
@@ -43057,6 +43087,7 @@ kildegras
 kildegress
 kildehenvisning
 kildekritikk
+kildematerial
 kildemateriale
 kilden
 kildeplikt
@@ -43417,6 +43448,7 @@ kjeldegras
 kjeldegress
 kjeldehenvisning
 kjeldekritikk
+kjeldematerial
 kjeldemateriale
 kjeldeplikt
 kjeldeskrift
@@ -43799,8 +43831,8 @@ kjøletårn
 kjølevann
 kjølevannsledning
 kjølevare
-kjølevassledning
 kjølevatn
+kjølevatnledning
 kjølevogn
 kjølevæske
 kjølgang
@@ -43827,6 +43859,7 @@ kjønnsakt
 kjønnsbalanse
 kjønnsbestemmelse
 kjønnsbestemt
+kjønnsbunden
 kjønnsbundet
 kjønnsbøying
 kjønnsbøyning
@@ -45697,6 +45730,7 @@ komme til unnsetning
 komme til veis ende
 komme til verden
 komme til å
+komme trekkende med
 komme under dobbelt ild
 komme under fund med
 komme under hammeren
@@ -45892,6 +45926,7 @@ kompositorisk
 kompositt
 komposittfartøy
 komposittkapitel
+komposittmaterial
 komposittmateriale
 kompositum
 kompost
@@ -46733,6 +46768,7 @@ koralløy
 koralmusikk
 koran
 koranskole
+korboge
 korbroder
 korbror
 korbue
@@ -47533,6 +47569,7 @@ krigsrisiko
 krigsrisikotillegg
 krigsrop
 krigsråd
+krigssegler
 krigsseiler
 krigsskade
 krigsskadeerstatning
@@ -48623,6 +48660,7 @@ kunstisbane
 kunstkjenner
 kunstkritiker
 kunstkritikk
+kunstla
 kunstlet
 kunstlær
 kunstløp
@@ -48866,9 +48904,9 @@ kvadrillion
 kvadrivium
 kvadrofoni
 kvadrofonisk
-kvadrupel
 kvadrupel-
 kvadrupelallianse
+kvadruppel
 kvae
 kvaelukt
 kvakk
@@ -50155,6 +50193,7 @@ langfri
 langfriminutt
 langgrunn
 langhalm
+langhalsa
 langhalset
 langhekk
 langhelg
@@ -60622,6 +60661,7 @@ nyfasisme
 nyfasistisk
 nyfeminisme
 nyfiken
+nyforelska
 nyforelsket
 nyfrelst
 nyfødt
@@ -61605,6 +61645,7 @@ oljehyre
 oljeindustri
 oljekake
 oljekilde
+oljekjelde
 oljeklær
 oljekrise
 oljekritt
@@ -63507,6 +63548,7 @@ overgjær
 overgjæra
 overgjæret
 overgrep
+overgrepsmaterial
 overgrepsmateriale
 overgripende
 overgriper
@@ -63759,6 +63801,7 @@ overstrekning
 overstryking
 overstrykning
 overstråle
+overstrøken
 overstrøket
 overstrømmende
 overstyre
@@ -63827,9 +63870,6 @@ overvannshandtering
 overvannshåndtering
 overvannsledning
 overvarme
-overvasshandtering
-overvasshåndtering
-overvassledning
 overvatn
 overveie
 overveielse
@@ -65059,7 +65099,6 @@ penthouse
 penthouseleilighet
 penultima
 peon
-pep
 pepp
 pepper
 pepperbøsse
@@ -65991,7 +66030,6 @@ plommetre
 plopp
 ploppe
 plosiv
-plot
 plott
 plotte
 plotte inn
@@ -68296,7 +68334,6 @@ pusteøvelse
 pusteøving
 pusting
 puszta
-put
 pute
 putetrekk
 putevar
@@ -68755,6 +68792,7 @@ påpakning
 påpasselig
 påpeke
 påpeking
+påplussa
 påplusset
 påplussing
 påregne
@@ -69702,6 +69740,7 @@ regatta
 regel
 regelbrott
 regelbrudd
+regelbunden
 regelbundet
 regelfast
 regelfeste
@@ -71336,6 +71375,7 @@ rombe
 rombisk
 romdrakt
 rome
+romegras
 romegress
 romenhet
 romer
@@ -72470,6 +72510,7 @@ rørfløyte
 rørforma
 rørformet
 rørgate
+rørgras
 rørgress
 rørig
 rørledning
@@ -73274,6 +73315,7 @@ sammensetting
 sammenskott
 sammenskottsfest
 sammenskottslag
+sammenskreven
 sammenskrevet
 sammenskriving
 sammenskrivning
@@ -73994,6 +74036,7 @@ seglende
 segler
 seglerfamilie
 seglfartøy
+seglflate
 seglfly
 seglflyger
 seglflyging
@@ -75764,7 +75807,7 @@ sikkerhetstrussel
 sikkerhetsventil
 sikkerlig
 sikkert kort
-sikkert som amen i kirka
+sikkert som amen i kirken
 sikkert som lås
 sikkimeser
 sikkimesisk
@@ -78860,6 +78903,7 @@ skorte
 skorte på
 skose
 skoskap
+skoskei
 skoskje
 skoslit
 skoslitasje
@@ -78975,6 +79019,7 @@ skrapmark
 skrapmetall
 skrapp
 skrappe
+skrapskau
 skrapskog
 skrapslått
 skrapt
@@ -79052,6 +79097,7 @@ skrelling
 skremme
 skremme opp
 skremme vannet av noen
+skremme vettet av noen
 skremmebilde
 skremmelig
 skremmeskott
@@ -81381,6 +81427,7 @@ snarest
 snarferd
 snarfota
 snarfotet
+snarføtt
 snargjort
 snarhendt
 snarkjøp
@@ -82248,7 +82295,7 @@ som så
 som sådan
 som troll av eske
 som verst
-som å skvette  vann på gåsa
+som å skvette vann på gåsa
 somali
 somalier
 somalisk
@@ -84111,6 +84158,7 @@ stangesokning
 stangfiske
 stangjern
 stangselleri
+stangskott
 stangskudd
 stank
 stanke
@@ -85604,6 +85652,7 @@ streikefare
 streikefond
 streikekasse
 streikeleder
+streikeramma
 streikerammet
 streikerett
 streikevakt
@@ -87667,6 +87716,7 @@ sybord
 syd
 sydame
 syde
+sydende
 sydenferie
 sydentur
 sydetter
@@ -87684,6 +87734,7 @@ sydland
 sydlandsk
 sydlending
 sydlig
+sydlys
 sydom
 sydost
 sydover
@@ -87703,6 +87754,7 @@ sydvendt
 sydvest
 sydvestlig
 sydveststorm
+sydvestvind
 sydøst
 sydøstlig
 syenitt
@@ -88231,6 +88283,7 @@ såpestykke
 såpevann
 såpevatn
 sår
+såra
 sårad
 sårbar
 sårbarhet
@@ -90835,6 +90888,7 @@ tidsbilde
 tidsbombe
 tidsbruk
 tidsbryter
+tidsbunden
 tidsbundet
 tidsbøying
 tidsbøyning
@@ -90923,12 +90977,6 @@ tidtaing
 tidtaker
 tidtaking
 tidtrøyte
-tidvass-strøm
-tidvassbelte
-tidvassbølge
-tidvassforskjell
-tidvasskraftverk
-tidvasstrøm
 tidvatn
 tidvatnbelte
 tidvatnbølge
@@ -92422,6 +92470,7 @@ topologisk
 topp
 topp-plan
 topp-punkt
+toppa
 toppand
 toppbrekk
 toppdivisjon
@@ -92750,6 +92799,7 @@ tradisjonalistisk
 tradisjonell
 tradisjonen tro
 tradisjonsbestemt
+tradisjonsbunden
 tradisjonsbundet
 tradisjonsbærer
 tradisjonslaus
@@ -93388,6 +93438,7 @@ treleddet
 trelerke
 trell
 trellbinde
+trellbunden
 trellbundet
 trellbåren
 trelldom
@@ -93901,6 +93952,7 @@ trollurt
 trollvise
 trollvær
 trolløye
+trolova
 trolove
 trolove seg
 trolovelse
@@ -94096,6 +94148,7 @@ truisme
 truistisk
 trulaus
 trulig
+trulova
 trulove
 trulovelse
 trulovet
@@ -94481,6 +94534,7 @@ tuberkulosesmitte
 tuberkuløs
 tuberose
 tue
+tuegras
 tuegress
 tuet
 tuete
@@ -96045,6 +96099,7 @@ ufeilbarlig
 ufeilbarlighet
 uferdig
 uff
+uff a meg
 uffe
 uffing
 ufiks
@@ -96351,6 +96406,7 @@ uimotstridelig
 uimotståelig
 uimottagelig
 uimottakelig
+uinnbunden
 uinnbundet
 uinnfridd
 uinnpakka
@@ -96955,6 +97011,7 @@ underkurs
 underkvalifisert
 underkøye
 underlag
+underlagsmaterial
 underlagsmateriale
 underlagt
 underledd
@@ -97484,6 +97541,7 @@ unotert
 unse
 unummerert
 unyansert
+unytta
 unytte
 unyttet
 unyttig
@@ -100089,6 +100147,7 @@ vandringsstav
 vandskjær
 vane
 vanearbeid
+vanebunden
 vanebundet
 vanedannende
 vanedranker
@@ -100295,6 +100354,7 @@ vannmengde
 vannmerke
 vannmetta
 vannmettet
+vannmål
 vannmåler
 vannmåling
 vannomslag
@@ -100324,6 +100384,7 @@ vannsamling
 vannscooter
 vannseng
 vannsig
+vannsjuk
 vannskada
 vannskadd
 vannskade
@@ -100359,6 +100420,7 @@ vanntett
 vanntette skott
 vanntilførsel
 vanntro
+vanntroll
 vanntrykk
 vanntunell
 vanntunnel
@@ -100370,6 +100432,7 @@ vannvarmer
 vannveg
 vannvei
 vannverk
+vannvette
 vannvogn
 vannymfe
 vannåre
@@ -100670,7 +100733,6 @@ varmtvassbeholder
 varmtvassbereder
 varmtvasskran
 varmtvassomslag
-varmtvasstank
 varmtvatn
 varmtvatntank
 varmvatn
@@ -100803,284 +100865,59 @@ vasomotor
 vasomotorisk
 vasomotorisk nerve
 vass-
-vass-sag
-vass-samling
-vass-scooter
 vass-sele
-vass-seng
-vass-sig
 vass-sild
 vass-sjuk
-vass-skada
-vass-skadd
-vass-skade
-vass-skadet
-vass-ski
-vass-skille
-vass-skisport
-vass-sklie
-vass-skorpe
-vass-skrekk
-vass-skuter
-vass-slange
-vass-slipe
-vass-smak
 vass-soleie
-vass-spann
-vass-speil
 vass-spissmus
-vass-sport
-vass-spreder
-vass-sprut
-vass-stamp
-vass-stand
-vass-stoff
-vass-stoffperoksid
-vass-stråle
-vass-strøm
-vass-søl
-vass-søyle
-vassag
-vassaktig
-vassamling
+vass-syk
 vassarv
 vassarve
 vassause
-vassavgift
-vassavkjøling
-vassavkjølt
-vassavstøtende
-vassavstøytende
-vassavvisende
-vassbad
-vassbakkels
-vassbakkelse
-vassbalje
-vassballong
-vassbasseng
-vassbeis
-vassbeise
 vassblande
-vassblemme
-vassblå
-vassblære
 vassbløyte
-vassboble
-vassbord
 vassbotn
-vassbregne
-vassbrett
-vassbruk
-vassbrønn
 vassbygging
 vassbygningskunst
 vassbygningsteknikk
-vassbåren
-vassbåret
-vassbærer
-vassbæring
-vassbøffel
-vassbøtte
-vasscooter
-vassdam
-vassdamp
 vassdrag
 vassdragsregulering
 vassdragsutbygging
 vassdragsvesen
-vassdrivende
 vassdrukken
-vassdråpe
-vassdyr
 vassdyrking
 vasse
 vassele
 vassen
 vassende
-vasseng
-vassfall
 vassfar
-vassfarge
-vassfast
-vassfat
-vassfilter
-vassfiltrering
 vassfis
-vassflaske
-vassflate
-vassflom
 vassflyndre
-vassforbruk
 vassfordamper
-vassforsyning
-vassforsyningsanlegg
-vassforurensing
-vassforurensning
-vassfri
-vassfugl
-vassfull
-vassfylt
-vassførende
-vassføring
-vassgang
-vassgass
-vassglass
 vassgras
 vassgraut
-vassgrav
 vassgress
 vassgro
-vassgryte
-vassgrøft
-vasshage
-vasshinne
+vassgrøt
 vasshjul
-vassholdig
-vasshull
-vasshøgde
-vasshøl
-vasshøyde
-vassidrett
-vassig
 vassild
-vassinnhold
-vassinntak
 vassis
 vassjuk
-vasskada
-vasskadd
-vasskade
-vasskadet
 vasskald
 vasskall
-vasskalv
-vasskanal
-vasskanne
-vasskanon
-vasskant
-vasskaraffel
-vasski
-vasskikkert
-vasskilde
-vasskille
-vasskisport
-vasskjel
-vasskjelde
-vasskjele
-vasskjemme
-vasskjøler
-vasskjøling
-vasskjølt
-vassklar
-vassklie
-vassklosett
-vasskoker
-vasskopper
-vasskorpe
-vasskraft
 vasskraftmaskin
-vasskraftutbygging
-vasskraftverk
-vasskran
-vasskrekk
-vasskrig
-vasskringle
-vasskrukke
-vasskultur
 vasskunst
-vasskur
-vasskuter
-vasskvalitet
-vasslange
-vasslating
-vasslaus
-vassledning
-vasslekkasje
-vasslilje
-vasslinje
-vasslipe
-vassloppe
-vasslås
-vassløper
-vassløs
-vassløselig
-vassløsning
-vassløyselig
-vassmagasin
-vassmak
-vassmaling
-vassmangel
-vassmasse
-vassmelon
-vassmengde
-vassmerke
-vassmetta
-vassmettet
 vassmål
-vassmåler
-vassmåling
-vassnymfe
 vassoleie
-vassomslag
-vassorgel
-vassoverflate
-vasspann
-vasspark
-vasspeil
-vasspepper
 vasspest
-vasspipe
 vasspissmus
-vasspistol
-vassplaning
-vassplante
-vasspolo
-vassport
-vasspost
-vasspreder
-vassprut
-vassprøve
-vasspumpe
-vasspytt
 vassrenne
-vassrenseanlegg
-vassrensing
-vassressurs
-vassrett
-vassrik
-vassrotte
-vassrør
-vasstamp
-vasstand
-vasstank
-vasstap
-vasstett
-vasstilførsel
-vasstoff
-vasstoffperoksid
-vasstro
 vasstroll
 vasstrukken
-vasstrykk
-vasstråle
-vasstrøm
-vasstunell
-vasstunnel
-vassturbin
-vasstårn
-vasstønne
-vassuttak
-vassvarmer
-vassveg
-vassvei
 vassvelling
-vassverk
 vassvette
-vassvogn
+vassyk
 vassyte
-vassåre
-vassøl
-vassøyle
 vater
 vaterbord
 vaterpass
@@ -102821,6 +102658,7 @@ videreformidling
 videreføre
 videreføring
 videregående
+videregående opplæring
 videregående skole
 viderekommen
 viderekommet
