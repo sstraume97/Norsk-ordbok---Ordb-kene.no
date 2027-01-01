@@ -7514,6 +7514,7 @@ besøksforbod
 besøksgard
 besøkskontroll
 besøksparkering
+besøksreise
 besøksrett
 besøkstal
 besøkstid
@@ -7763,10 +7764,12 @@ biesamfunn
 biestikk
 biesverm
 bievoks
+bievokspapir
 bifangst
 biff
 biff stroganoff
 biff tartar
+biff tatar
 biffkjøt
 biffkjøtt
 bifigur
@@ -51720,6 +51723,7 @@ krimsjuk
 krimsjuke
 krimskrams
 krimsykje
+krimtartar
 krimtatar
 krimtatarisk
 kring
@@ -52235,6 +52239,9 @@ krymp
 krympe
 krympefri
 krymping
+krymtartar
+krymtatar
+krymtatarisk
 kryne
 kryofor
 kryolitt
@@ -78793,6 +78800,7 @@ ryle
 ryllik
 rynje
 rynke
+rynke på nasen
 rynkerose
 rynkete
 rype
@@ -99971,6 +99979,8 @@ tiara
 tibetanar
 tibetansk
 tibeto-burmansk
+tics
+ticse
 tid
 tida lækjer alle sår
 tidar-
@@ -109670,6 +109680,7 @@ utre
 utreiar
 utreidd
 utreiing
+utreinska
 utreinsking
 utreinskingsaksjon
 utreis
@@ -109765,6 +109776,8 @@ utsalspris
 utsalsstad
 utsalsvare
 utsauma
+utsegla
+utsegld
 utsegling
 utsegn
 utsegnskraft
@@ -109787,6 +109800,8 @@ utsetting
 utsidar
 utside
 utsig
+utsigla
+utsigld
 utsigling
 utsikt
 utsiktsplass
@@ -109798,7 +109813,9 @@ utsjekking
 utsjåande
 utsjånad
 utskeiing
+utskiftbar
 utskifte
+utskifteleg
 utskifting
 utskiftingslov
 utskild
@@ -109814,6 +109831,7 @@ utskjemd
 utskjemming
 utskjemt
 utskjenking
+utskjenkingsstad
 utskjer
 utskjerar
 utskjering
@@ -109885,6 +109903,7 @@ utspionere
 utspionering
 utspjåka
 utspjåking
+utsprengd
 utsprenging
 utspring
 utsprungen
@@ -109938,6 +109957,7 @@ utstøytt
 utsugar
 utsuging
 utsval
+utsveitta
 utsvelt
 utsvelta
 utsvelting
@@ -110015,6 +110035,7 @@ uttyding
 uttynna
 uttynning
 uttynnt
+uttært
 uttømd
 uttømmande
 uttømming
@@ -115786,7 +115807,6 @@ vådeverk
 våe
 våeskap
 våg
-våga vona
 vågal
 vågande
 våganværing
@@ -115795,6 +115815,7 @@ våge
 våge seg
 våge seg til
 våge skinnet
+våge vona
 vågeferd
 vågehals
 vågekval
@@ -116584,6 +116605,7 @@ yrkesretta
 yrkesrettleiar
 yrkesrettleiing
 yrkesrolle
+yrkesrøynsle
 yrkessjukdom
 yrkessjåfør
 yrkesskade
@@ -117809,6 +117831,7 @@ zzz
 ønskekonsert
 ønskekvist
 ønskeleg
+ønskelegheit
 ønskeliste
 ønskemål
 ønskeplate
@@ -117829,6 +117852,7 @@ zzz
 ønskjekonsert
 ønskjekvist
 ønskjeleg
+ønskjelegheit
 ønskjeliste
 ønskjemål
 ønskjeplate

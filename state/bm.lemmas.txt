@@ -3213,6 +3213,7 @@ ansvarshaver
 ansvarslaus
 ansvarsløs
 ansvarsløshet
+ansvarsløyse
 ansvarsområde
 ansvarsskade
 ansvarstung
@@ -6273,6 +6274,7 @@ barnlaus
 barnlig
 barnløs
 barnløshet
+barnløyse
 barnsbein
 barnsben
 barnslig
@@ -7806,6 +7808,7 @@ bifangst
 biff
 biff stroganoff
 biff tartar
+biff tatar
 biffkjøtt
 bifigur
 bifil
@@ -14160,10 +14163,6 @@ djupvannsdykker
 djupvannsfisk
 djupvannsreke
 djupvannsrigg
-djupvassdykker
-djupvassfisk
-djupvassreke
-djupvassrigg
 djupål
 dl
 dm
@@ -15375,10 +15374,6 @@ dypvannsdykker
 dypvannsfisk
 dypvannsreke
 dypvannsrigg
-dypvassdykker
-dypvassfisk
-dypvassreke
-dypvassrigg
 dypål
 dyr
 dyreaktivist
@@ -19716,9 +19711,6 @@ ferskvannsfiske
 ferskvannskreps
 ferskvare
 ferskvaredisk
-ferskvassfisk
-ferskvassfiske
-ferskvasskreps
 ferskvatn
 fert
 fertil
@@ -22858,6 +22850,7 @@ formloff
 formlære
 formløs
 formløshet
+formløyse
 formode
 formodentlig
 formoder
@@ -23884,7 +23877,6 @@ fostersøster
 fosterutvikling
 fostervann
 fostervannsprøve
-fostervassprøve
 fostervatn
 fostervev
 fostre
@@ -24438,6 +24430,7 @@ fredlaus
 fredlyse
 fredløs
 fredløshet
+fredløyse
 fredning
 fredningsbestemmelse
 fredningslov
@@ -29366,6 +29359,7 @@ grenselinje
 grenselos
 grenseløs
 grenseløshet
+grenseløyse
 grensemerke
 grenseområde
 grenseoppgang
@@ -29849,8 +29843,6 @@ grunnutdannelse
 grunnutdanning
 grunnvann
 grunnvannsspeil
-grunnvass-speil
-grunnvasspeil
 grunnvatn
 grunnverdi
 grunnvev
@@ -30219,6 +30211,7 @@ gudinne
 gudlaus
 gudløs
 gudløshet
+gudløyse
 gudmor
 gudnådslig
 gudsbarn
@@ -32963,6 +32956,7 @@ heimlov
 heimlån
 heimløs
 heimløshet
+heimløyse
 heimom
 heimover
 heimrast
@@ -33585,6 +33579,7 @@ hensynslaus
 hensynsledd
 hensynsløs
 hensynsløshet
+hensynsløyse
 hensyntagen
 hensyntaing
 hensyntaken
@@ -34263,6 +34258,7 @@ hjemlov
 hjemlån
 hjemløs
 hjemløshet
+hjemløyse
 hjemme
 hjemmealeinefest
 hjemmealenefest
@@ -34441,6 +34437,7 @@ hjertelaus
 hjertelig
 hjerteløs
 hjerteløshet
+hjerteløyse
 hjertemassasje
 hjertens
 hjertensgod
@@ -34582,6 +34579,7 @@ hodelus
 hodelykt
 hodeløs
 hodeløshet
+hodeløyse
 hodepine
 hodeplagg
 hodepryd
@@ -36479,6 +36477,7 @@ håpefull
 håplaus
 håpløs
 håpløshet
+håpløyse
 hår
 håravfall
 hårbalsam
@@ -37333,6 +37332,7 @@ i det små
 i det stille
 i det store og hele
 i det stykket er de like
+i det uendelige
 i det vide og det brede
 i det ytre
 i disfavør av
@@ -37576,6 +37576,7 @@ i samme åndedrag
 i samme øyeblikk
 i sammen
 i sammenligning med
+i seg selv
 i senn
 i sikte
 i sin alminnelighet
@@ -38885,6 +38886,7 @@ inn til
 innabords
 innabygds
 innabygdsboende
+innabygdsbuende
 innabys
 innad
 innadvendt
@@ -39021,6 +39023,7 @@ innenat
 innenbords
 innenbygds
 innenbygdsboende
+innenbygdsbuende
 innenbys
 innendørs
 innendørsidrett
@@ -39170,6 +39173,7 @@ innholdslaus
 innholdsliste
 innholdsløs
 innholdsløshet
+innholdsløyse
 innholdsproduksjon
 innholdsprodusent
 innholdsrik
@@ -41677,7 +41681,6 @@ kaldtvannsomslag
 kaldtvassomslag
 kaldtvatn
 kaldvatn
-kaldvatnkran
 kaldvær
 kalebass
 kalebasstre
@@ -43832,7 +43835,6 @@ kjølevann
 kjølevannsledning
 kjølevare
 kjølevatn
-kjølevatnledning
 kjølevogn
 kjølevæske
 kjølgang
@@ -46433,6 +46435,7 @@ kontaktlinse
 kontaktlærer
 kontaktløs
 kontaktløshet
+kontaktløyse
 kontaktnett
 kontaktor
 kontaktperson
@@ -47239,6 +47242,7 @@ kraftledningsgate
 kraftlinje
 kraftløs
 kraftløshet
+kraftløyse
 kraftmarked
 kraftmåler
 kraftnatur
@@ -47640,6 +47644,7 @@ krimserie
 krimsjuk
 krimsjuke
 krimskrams
+krimtartar
 krimtatar
 krimtatarisk
 kring
@@ -48047,6 +48052,9 @@ krymp
 krympe
 krympefri
 krymping
+krymtartar
+krymtatar
+krymtatarisk
 kryne
 kryofor
 kryolitt
@@ -55750,6 +55758,7 @@ meiningsfylt
 meiningslaus
 meiningsløs
 meiningsløshet
+meiningsløyse
 meiningsmotstander
 meiningsmåling
 meiningsterror
@@ -56072,6 +56081,7 @@ meningsfylt
 meningslaus
 meningsløs
 meningsløshet
+meningsløyse
 meningsmotstander
 meningsmåling
 meningsterror
@@ -57620,6 +57630,7 @@ morkne
 morlaus
 morløs
 morløshet
+morløyse
 mormon
 mormoner
 mormonisme
@@ -60398,6 +60409,7 @@ normgivende
 normlaus
 normløs
 normløshet
+normløyse
 normpunkt
 norn
 norne
@@ -67274,6 +67286,7 @@ prinsippfast
 prinsipplaus
 prinsippløs
 prinsippløshet
+prinsippløyse
 prinsipprogram
 prinsipprytter
 prinsipprytteri
@@ -69414,6 +69427,7 @@ raster
 rastlaus
 rastløs
 rastløshet
+rastløyse
 ratata
 ratatouille
 rate
@@ -70295,6 +70309,7 @@ rens
 rense
 rense lufta
 rense opp
+rense språket
 rense ut
 rensekrem
 rensekum
@@ -70522,6 +70537,7 @@ respektive
 respektlaus
 respektløs
 respektløshet
+respektløyse
 respirasjon
 respirator
 respiratorisk
@@ -70695,6 +70711,7 @@ rettlinja
 rettlinjet
 rettløs
 rettløshet
+rettløyse
 rettmaske
 rettmessig
 rettnok
@@ -70760,6 +70777,7 @@ rettslærd
 rettslære
 rettsløs
 rettsløshet
+rettsløyse
 rettsmedisin
 rettsmiddel
 rettsmøte
@@ -72005,6 +72023,7 @@ ryggelys
 ryggeslaus
 ryggesløs
 ryggesløshet
+ryggesløyse
 ryggesokning
 ryggfinne
 rygging
@@ -72995,8 +73014,6 @@ salttap
 saltvann
 saltvannsfisk
 saltvannsfiske
-saltvassfisk
-saltvassfiske
 saltvatn
 saltverk
 saltværing
@@ -73841,6 +73858,7 @@ savl
 savle
 savn
 savne
+savne sidestykke
 sc.
 scampi
 scandium
@@ -75553,6 +75571,7 @@ si noe til godt
 si opp
 si på
 si seg lei for
+si seg selv
 si seks
 si stopp
 si takk for seg
@@ -78479,6 +78498,7 @@ skjødehund
 skjødeslaus
 skjødesløs
 skjødesløshet
+skjødesløyse
 skjøge
 skjønn
 skjønne
@@ -79332,6 +79352,7 @@ skruppel
 skruppellaus
 skruppelløs
 skruppelløshet
+skruppelløyse
 skrupuløs
 skrustikke
 skrutrekker
@@ -80814,6 +80835,7 @@ smakfull
 smaklaus
 smakløs
 smakløshet
+smakløyse
 smaksbombe
 smakscelle
 smaksdommer
@@ -82463,6 +82485,7 @@ sorggruppe
 sorglaus
 sorgløs
 sorgløshet
+sorgløyse
 sorgmild
 sorgmod
 sorgmunter
@@ -83758,6 +83781,7 @@ språklinje
 språklyd
 språkløs
 språkløshet
+språkløyse
 språkmektig
 språkmessig
 språkmodell
@@ -85154,6 +85178,7 @@ stofflaus
 stofflig
 stoffløs
 stoffløshet
+stoffløyse
 stoffmengde
 stoffmisbruk
 stoffmisbruker
@@ -89577,6 +89602,7 @@ tannlegetime
 tannlyd
 tannløs
 tannløshet
+tannløyse
 tannmarg
 tannpasta
 tannpine
@@ -90819,6 +90845,8 @@ tiara
 tibetaner
 tibetansk
 tibeto-burmansk
+tics
+ticse
 tid
 tidbolk
 tidbøying
@@ -90861,6 +90889,7 @@ tidligvakt
 tidlås
 tidløs
 tidløshet
+tidløyse
 tidobbel
 tidobbelt
 tidoble
@@ -90978,11 +91007,6 @@ tidtaker
 tidtaking
 tidtrøyte
 tidvatn
-tidvatnbelte
-tidvatnbølge
-tidvatnforskjell
-tidvatnkraftverk
-tidvatnstrøm
 tidvis
 tie
 tie i hjel
@@ -91034,6 +91058,7 @@ tikronemynt
 tikroner
 tikroneseddel
 tikroning
+tiks
 tikse
 tiksotrop
 tiksotropi
@@ -93961,6 +93986,7 @@ troloving
 trolsk
 troløs
 troløshet
+troløyse
 trom
 trombe
 trombin
@@ -94156,6 +94182,7 @@ truloving
 trulte
 truløs
 truløshet
+truløyse
 trumf
 trumfe
 trumfess
@@ -94306,7 +94333,6 @@ trykktung
 trykktype
 trykkvann
 trykkvannsreaktor
-trykkvassreaktor
 trykkvatn
 trykkventil
 trykkøking
@@ -97178,18 +97204,7 @@ undervannssport
 undervannssvømming
 undervannsteknologi
 undervarme
-undervass-skjær
-undervass-sport
-undervass-svømming
-undervassbåt
 undervasskabel
-undervasskamera
-undervasskjær
-undervassledning
-undervassport
-undervassrugby
-undervassteknologi
-undervassvømming
 undervegs
 underveis
 undervekt
@@ -98406,6 +98421,7 @@ uten omsvøp
 uten persons anseelse
 uten plett og lyte
 uten sammenligning
+uten sidestykke
 uten spørsmål
 uten tvil
 uten videre
@@ -99214,6 +99230,7 @@ utskille
 utskille seg
 utskilling
 utskillingsprosess
+utskilt
 utskipe
 utskiper
 utskiping
@@ -99459,6 +99476,7 @@ uttrekking
 uttrekksbord
 uttrekksseng
 uttrekning
+uttrett
 uttrukken
 uttrukket
 uttrykk
@@ -99478,6 +99496,7 @@ uttrådt
 uttrønder
 uttrøndersk
 uttrøndsk
+uttrøtt
 uttun
 uttur
 uttvære
@@ -99502,6 +99521,9 @@ utukt
 utuktig
 utuktige skrifter
 utur
+utvaka
+utvaket
+utvakt
 utvalg
 utvalgsleder
 utvalgsmedlem
@@ -100218,6 +100240,7 @@ vann i kneet
 vann-
 vann-nymfe
 vannaktig
+vannause
 vannavgift
 vannavkjøling
 vannavkjølt
@@ -100728,19 +100751,9 @@ varmtvannsbereder
 varmtvannskran
 varmtvannsomslag
 varmtvannstank
-varmtvassanlegg
-varmtvassbeholder
-varmtvassbereder
-varmtvasskran
-varmtvassomslag
 varmtvatn
 varmtvatntank
 varmvatn
-varmvatnanlegg
-varmvatnbeholder
-varmvatnbereder
-varmvatnkran
-varmvatnomslag
 varp
 varpanker
 varpe
@@ -100856,7 +100869,6 @@ vasketrommel
 vasketøy
 vaskevann
 vaskevannsfat
-vaskevassfat
 vaskevatn
 vasking
 vasle
@@ -100864,7 +100876,6 @@ vaso-
 vasomotor
 vasomotorisk
 vasomotorisk nerve
-vass-
 vass-sele
 vass-sild
 vass-sjuk
@@ -100873,7 +100884,6 @@ vass-spissmus
 vass-syk
 vassarv
 vassarve
-vassause
 vassblande
 vassbløyte
 vassbotn
@@ -102150,6 +102160,7 @@ verdiladet
 verdilaus
 verdiløs
 verdiløshet
+verdiløyse
 verdimessig
 verdimål
 verdimåler
@@ -102192,6 +102203,7 @@ vergefør
 vergelaus
 vergeløs
 vergeløshet
+vergeløyse
 vergemål
 vergemålslov
 vergemålsrett
@@ -102557,6 +102569,7 @@ vettig
 vettlaus
 vettløs
 vettløshet
+vettløyse
 vettskremme
 vettug
 vettugskap
@@ -104102,6 +104115,7 @@ vuggemei
 vuggemeie
 vuggesang
 vuggevise
+vugging
 vulgarisere
 vulgarisering
 vulgarisme
